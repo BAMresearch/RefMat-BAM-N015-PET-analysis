@@ -1,0 +1,8 @@
+numpy
+scipy
+pandas
+matplotlib
+lmfit
+notebook
+python-docx
+openpyxl
