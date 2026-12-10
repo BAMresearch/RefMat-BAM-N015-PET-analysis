@@ -17,6 +17,20 @@ It can be found as a dataset on Zenodo: https://zenodo.org/records/25055039
     LICENSE
     README.md
 
+## Checksums
+
+    md5sum -b RefMat-BAM-N015-PET-data-v1.0.0.zip 
+
+    a73208522c0a6cb32338810cf68d6c7f *RefMat-BAM-N015-PET-data-v1.0.0.zip
+
+    sha256sum -b RefMat-BAM-N015-PET-data-v1.0.0.zip 
+
+    b31b621ed6a5311fe0de6412f3baaddea898d81c9ab1e8247a1a55f2840f6dd7 *RefMat-BAM-N015-PET-data-v1.0.0.zip
+
+    b2sum -b RefMat-BAM-N015-PET-data-v1.0.0.zip
+
+    642448d110e0c62e163d92fa8925ce1487f717c8fc94a0f4b8ba9780913146dbe4acebc06d5b68f3da2bec2bf35ed8c8abf6cd51afc2eb5b37c35bd9d6194a5c *RefMat-BAM-N015-PET-data-v1.0.0.zip
+
 ## License
 
 This dataset is licensed under the Creative Commons Attribution 4.0 International license (CC BY 4.0).
